@@ -1090,7 +1090,7 @@ do
 
 	kairoMM2Runtime.window = Window
 
-	Window:Tag({ Title = "Release", Icon = "rocket", Color = Color3.fromRGB(255, 13, 49) })
+	Window:Tag({ Title = "v0.01", Color = Color3.fromRGB(0, 255, 0) })
 	isOwner = false
 
 	local function fn20()
